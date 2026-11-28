@@ -1,11 +1,11 @@
 {
   "packageName": "com.veronayatirim.portal",
-  "versionCode": 18,
-  "versionName": "1.0.18",
-  "apkUrl": "https://raw.githubusercontent.com/raunchz/verona-android-updates/main/releases/VeronaYatirim-1.0.18.apk",
-  "sha256": "9bc1ff40e3f64de589e751e11c5bedf1d8a81193c35c82c87dd908a508743775",
-  "sizeBytes": 4031255,
+  "versionCode": 21,
+  "versionName": "2.0.1",
+  "apkUrl": "https://raw.githubusercontent.com/raunchz/verona-android-updates/main/releases/VeronaYatirim-2.0.1.apk",
+  "sha256": "88b9151e2fd981a74356453b430e261f1e9c86d420cd7157d92faf514e3d932f",
+  "sizeBytes": 6561054,
   "releaseNotes": [
-    "GitHub tabanlı otomatik güncelleme bildirimi, indirme doğrulaması ve Android kurulum akışı eklendi."
+    "Verona Yatırım Android 2.0.1 sürümü kullanıma hazır."
   ]
 }
