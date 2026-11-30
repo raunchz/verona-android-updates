@@ -1,12 +1,13 @@
 {
   "packageName": "com.veronayatirim.portal",
-  "versionCode": 23,
-  "versionName": "2.0.2",
-  "apkUrl": "https://raw.githubusercontent.com/raunchz/verona-android-updates/main/releases/VeronaYatirim-2.0.2.apk",
-  "sha256": "8ed75c8927b8141033a8b9b54267822ab5cb1e3c95e25a17fe4dae53c03b38f6",
+  "versionCode": 24,
+  "versionName": "2.0.3",
+  "apkUrl": "https://raw.githubusercontent.com/raunchz/verona-android-updates/main/releases/VeronaYatirim-2.0.3.apk",
+  "sha256": "68e93c854ad0beff891b34ad8ece53f2f64baa51bd7f1aaa32fc7699155aeed7",
   "sizeBytes": 6571306,
   "releaseNotes": [
-    "Uygulama açılışında günlük güncelleme denetimi eklendi.",
-    "Portal ekranının alt ortasına Güncellemeleri denetle düğmesi eklendi."
+    "Portal logosu büyütüldü.",
+    "Güncellemeleri denetle düğmesi küçültülüp biraz aşağı alındı.",
+    "Uygulama adı Verona Yatırım olarak güncellendi."
   ]
 }
