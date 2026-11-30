@@ -4,7 +4,7 @@ This public repository distributes signed APK builds only. The Android source re
 
 The app checks [latest.json](https://raw.githubusercontent.com/raunchz/verona-android-updates/main/latest.json) on launch, at most once per 24 hours, and shows an update prompt when a newer build is available. Users can also check at any time with the **Güncellemeleri denetle** button on the portal screen. Before opening Android's installer, the app verifies the APK package, version, SHA-256, and signing certificate. Android asks the user to confirm installation.
 
-Current release: **2.0.2** ([download APK](https://raw.githubusercontent.com/raunchz/verona-android-updates/main/releases/VeronaYatirim-2.0.2.apk)). Users can install [VeronaYatirim-1.0.18.apk](https://raw.githubusercontent.com/raunchz/verona-android-updates/main/releases/VeronaYatirim-1.0.18.apk) as the minimum supported baseline for update checks.
+Current release: **2.0.3** ([download APK](https://raw.githubusercontent.com/raunchz/verona-android-updates/main/releases/VeronaYatirim-2.0.3.apk)). Users can install [VeronaYatirim-1.0.18.apk](https://raw.githubusercontent.com/raunchz/verona-android-updates/main/releases/VeronaYatirim-1.0.18.apk) as the minimum supported baseline for update checks.
 
 ## Publishing a future APK
 
