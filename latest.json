@@ -1,11 +1,11 @@
 {
   "packageName": "com.veronayatirim.portal",
-  "versionCode": 28,
-  "versionName": "2.0.7",
-  "apkUrl": "https://raw.githubusercontent.com/raunchz/verona-android-updates/main/releases/VeronaYatirim-2.0.7.apk",
-  "sha256": "28298c492ae4c2e34dfc2578c4f035898e5f45ce5a7b305aa0488db9c0f31b12",
+  "versionCode": 29,
+  "versionName": "2.0.8",
+  "apkUrl": "https://raw.githubusercontent.com/raunchz/verona-android-updates/main/releases/VeronaYatirim-2.0.8.apk",
+  "sha256": "729d763edf7df38eb325b4a3dc6b0a9c3f53a7be3e151eddd04abbfbf48d4e98",
   "sizeBytes": 6570658,
   "releaseNotes": [
-    "2.0.6 üzerinden uygulama içi güncellemeyi denemek için hazırlanan sürüm."
+    "Portal düğmesinin metni “Yeni sürümü denetle” olarak değiştirildi."
   ]
 }
