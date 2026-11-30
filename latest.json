@@ -1,12 +1,11 @@
 {
   "packageName": "com.veronayatirim.portal",
-  "versionCode": 26,
-  "versionName": "2.0.5",
-  "apkUrl": "https://raw.githubusercontent.com/raunchz/verona-android-updates/main/releases/VeronaYatirim-2.0.5.apk",
-  "sha256": "4e212d35e49bd0bda40b0b00ccbf6fd57edbac1862cf0517b9cb511474034b47",
-  "sizeBytes": 6571498,
+  "versionCode": 27,
+  "versionName": "2.0.6",
+  "apkUrl": "https://raw.githubusercontent.com/raunchz/verona-android-updates/main/releases/VeronaYatirim-2.0.6.apk",
+  "sha256": "1bf6a6bea364b5138bf31840b67123086a263e852e78d3c21be0322ebd3f363c",
+  "sizeBytes": 6570654,
   "releaseNotes": [
-    "İndirme ve paket doğrulama hataları ayrı gösteriliyor.",
-    "Güncelleme APK’sı indirilirken önbellek kullanılmıyor."
+    "Güncelleme indirme doğrulaması düzeltildi. APK bütünlüğü boyut ve SHA-256 ile denetleniyor. Kurulumda Android’in imza kontrolü kullanılıyor."
   ]
 }
