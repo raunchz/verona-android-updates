@@ -1,11 +1,13 @@
 {
   "packageName": "com.veronayatirim.portal",
-  "versionCode": 33,
-  "versionName": "2.0.12",
-  "apkUrl": "https://raw.githubusercontent.com/raunchz/verona-android-updates/main/releases/VeronaYatirim-2.0.12.apk",
-  "sha256": "2c7e26fd4dc8e16aaf8341753b35223a1159bc0aab93a388ddedc7f054e6f995",
-  "sizeBytes": 5932522,
+  "versionCode": 34,
+  "versionName": "2.0.13",
+  "apkUrl": "https://raw.githubusercontent.com/raunchz/verona-android-updates/main/releases/VeronaYatirim-2.0.13.apk",
+  "sha256": "0f100d7a2f8dafa0dd83ae6667abbd06b98b468f8133612bf44f460129c3210a",
+  "sizeBytes": 6599076,
   "releaseNotes": [
-    "Test güncellemesi: güncelleme penceresi, indirme yüzdesi ve kurulum akışını deneyebilirsiniz."
+    "Açılış animasyonundan bağımsız güncelleme denetimi ve alternatif GitHub bağlantısı.",
+    "Bağlantı hatalarında görünür açıklama ve yeniden deneme.",
+    "Küçük ekranlarda Portal kaydırma, Desk metin/düğme/kart düzeni ve Harita kontrol alanları düzeltmeleri."
   ]
 }
