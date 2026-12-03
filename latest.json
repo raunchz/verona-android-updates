@@ -1,13 +1,13 @@
 {
   "packageName": "com.veronayatirim.portal",
-  "versionCode": 31,
-  "versionName": "2.0.10",
-  "apkUrl": "https://raw.githubusercontent.com/raunchz/verona-android-updates/main/releases/VeronaYatirim-2.0.10.apk",
-  "sha256": "0553e56bab947519e59aee43d1b01a1d3872dfd5447e56bf1c84afd1a96ccec8",
-  "sizeBytes": 5930058,
+  "versionCode": 32,
+  "versionName": "2.0.11",
+  "apkUrl": "https://raw.githubusercontent.com/raunchz/verona-android-updates/main/releases/VeronaYatirim-2.0.11.apk",
+  "sha256": "be1522cc746989afdc6fbe990b004d42d11bf19a1a4e035746803e4c2706fb79",
+  "sizeBytes": 5932526,
   "releaseNotes": [
-    "Telefon bildirim izni girişte istenir; FCM cihaz kaydı her girişte yenilenir.",
-    "Kapatılmış bildirim tercihi korunur.",
-    "Desk girişindeki Firebase izin düzeltmeleriyle uyumludur."
+    "Uygulama açılışında ve ön plana dönüşte güncelleme kontrolü.",
+    "Yeni sürüm penceresi ve izin varsa telefon bildirimi.",
+    "İndirme yüzdesi, yeniden deneme ve yükleme izninden dönünce kuruluma devam."
   ]
 }
