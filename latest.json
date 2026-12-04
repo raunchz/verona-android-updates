@@ -1,13 +1,13 @@
 {
   "packageName": "com.veronayatirim.portal",
-  "versionCode": 34,
-  "versionName": "2.0.13",
-  "apkUrl": "https://raw.githubusercontent.com/raunchz/verona-android-updates/main/releases/VeronaYatirim-2.0.13.apk",
-  "sha256": "0f100d7a2f8dafa0dd83ae6667abbd06b98b468f8133612bf44f460129c3210a",
-  "sizeBytes": 6599076,
+  "versionCode": 35,
+  "versionName": "2.0.14",
+  "apkUrl": "https://raw.githubusercontent.com/raunchz/verona-android-updates/main/releases/VeronaYatirim-2.0.14.apk",
+  "sha256": "413cb5906014e1f7c1a2ebfb92d5a1e51362d848ab491c6bb197b8447b3c4b74",
+  "sizeBytes": 7062849,
   "releaseNotes": [
-    "Açılış animasyonundan bağımsız güncelleme denetimi ve alternatif GitHub bağlantısı.",
-    "Bağlantı hatalarında görünür açıklama ve yeniden deneme.",
-    "Küçük ekranlarda Portal kaydırma, Desk metin/düğme/kart düzeni ve Harita kontrol alanları düzeltmeleri."
+    "Android cihazlarında ortak paketli yazı tipi ve tutarlı metin ölçüleri.",
+    "WebView sürümüne göre değişmeyen ortak mobil cam efekti.",
+    "Telefon genişliklerinde ortak ilan kartı düzeni; otomatik renk koyulaştırma kapatıldı."
   ]
 }
